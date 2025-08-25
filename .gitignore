@@ -1,0 +1,33 @@
+# === Java ===
+*.class
+*.jar
+*.war
+*.ear
+
+# Логи
+*.log
+
+# IDE-шные папки
+/.idea/
+/.vscode/
+/*.iml
+
+# Компиляция NetBeans
+/nbproject/private/
+/build/
+/dist/
+/nbbuild/
+/nbdist/
+/.nb-gradle/
+
+# Компиляция Eclipse
+/.classpath
+/.project
+/.settings/
+
+# Компиляция IntelliJ IDEA
+/out/
+
+# OS мусор
+.DS_Store
+Thumbs.db
